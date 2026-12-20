@@ -10,7 +10,8 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
+          java-version: 21
+      - uses: android-actions/setup-android@v3
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
       - name: Build Debug APK
@@ -19,3 +20,4 @@ jobs:
         with:
           name: shizuku-quest-apk
           path: manager/build/outputs/apk/debug/*.apk
+
